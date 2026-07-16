@@ -1,0 +1,35 @@
+# Env
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Uploads / data
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+.claude/
+
+# Locally-downloaded dev tools (not source, e.g. a manually-fetched Node binary)
+.local-tools/
+
+# Dev server logs
+*.log

@@ -1,0 +1,30 @@
+{
+  "description": "Sample retrieval evaluation questions. Replace `ticker` with a company you've uploaded documents for, and fill in `expected_keywords` with terms you expect a good retrieval to surface (used only as a manual-review hint, not an automated ground truth).",
+  "questions": [
+    {
+      "ticker": "AAPL",
+      "question": "What did the company say about revenue growth in its most recent filing?",
+      "expected_keywords": ["revenue", "growth", "year-over-year"]
+    },
+    {
+      "ticker": "AAPL",
+      "question": "What risks did management identify related to supply chain or manufacturing?",
+      "expected_keywords": ["supply chain", "manufacturing", "suppliers"]
+    },
+    {
+      "ticker": "AAPL",
+      "question": "How did gross margin or operating margin trend recently?",
+      "expected_keywords": ["gross margin", "operating margin"]
+    },
+    {
+      "ticker": "AAPL",
+      "question": "What did management say about capital allocation, buybacks, or dividends?",
+      "expected_keywords": ["buyback", "dividend", "capital return"]
+    },
+    {
+      "ticker": "AAPL",
+      "question": "Are there any customer concentration or competitive risks mentioned?",
+      "expected_keywords": ["competition", "customer concentration", "market share"]
+    }
+  ]
+}
